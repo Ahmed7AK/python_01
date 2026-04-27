@@ -8,7 +8,7 @@ class Plant:
         return f"{self.name}: {self.height}cm, {self.age} days old"
 
 
-def main() -> None:
+def main():
     print("=== Garden Plant Registry ===")
     plants = [
         Plant("Rose", 25, 30),

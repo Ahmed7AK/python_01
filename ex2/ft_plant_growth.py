@@ -15,7 +15,7 @@ class Plant:
         self.age_d += 1
 
 
-def main() -> None:
+def main():
     print("=== Garden Plant Growth ===")
     p = Plant("Rose", 25.0, 30, 0.8)
     print(p.show())
